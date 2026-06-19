@@ -116,7 +116,7 @@ attrs==26.1.0
 idna==3.18
 importlib-metadata==8.7.1
 packaging==26.2
-pysaml2==7.5.0
+pysaml2==7.5.4
 click-repl==0.3.0
 pycparser==3.0
 multidict==6.7.1
